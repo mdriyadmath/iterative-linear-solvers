@@ -1,6 +1,7 @@
 # iterative-linear-solvers
 Comparative implementation and convergence analysis of Jacobi and Gauss-Seidel iterative linear solvers in C and MATLAB.
 Mathematical Formulation, How to Run, Results & Analysis
+## Convergence Plot
 ![Convergence Comparison](IMG_1816.jpeg)
 ### Results Summary
 
@@ -13,3 +14,5 @@ Mathematical Formulation, How to Run, Results & Analysis
 * **Gauss-Seidel:** 1000 iterations | Final Error: `2.869e-02` | `24.3680 ms`
 
 **Key Takeaway:** Gauss-Seidel converged faster on the 3×3 system (11 vs. 15 iterations) and achieved a lower final error on the 1D Poisson system (`2.869e-02` vs. `9.547e-02`).
+### How to Run
+Open `src/project.m` in MATLAB, click **Run**, and enter `max_iter = 1000`, `tolerance = 1e-6`, and `N = 50` when prompted.
