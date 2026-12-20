@@ -69,18 +69,6 @@ ylabel('Max Step Error (log scale)');
 title(sprintf('1D Poisson System (N = %d)', N));
 legend('Jacobi', 'Gauss-Seidel', 'Location', 'northeast');
 
-scriptDir = fileparts(mfilename('fullpath'));
-if isempty(scriptDir), projectRoot = pwd;
-elseif endsWith(scriptDir, [filesep 'src']) || endsWith(scriptDir, '/src'), projectRoot = fileparts(scriptDir);
-else, projectRoot = scriptDir;
-end
-resultsDir = fullfile(projectRoot, 'results');
-if ~isfolder(resultsDir), mkdir(resultsDir); 
-end
-outPlot = fullfile(resultsDir, 'combined_convergence_analysis.png');
-saveas(gcf, outPlot); 
-fprintf('\nPlot saved automatically to: %s\n', outPlot); 
-
 function [x, iter, err_hist, runtime_ms] = solve_jacobi(A, b, max_iter, tol)
     n = length(b);
     x = zeros(n, 1);
