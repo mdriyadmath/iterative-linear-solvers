@@ -28,7 +28,7 @@ fprintf('Gauss-Seidel Solution   : x = %.8f, y = %.8f, z = %.8f (Iter: %d, Time:
     x_gs_val, iter_gs_val, t_gs_val);
 
 % PART 2: SCALABLE N x N SYSTEM 
-fprintf('\n=========== PART 2: SCALABLE 1D POISSON (N = %d) ===========\n', N); %[output:7524bea8]
+fprintf('\n=========== PART 2: SCALABLE 1D POISSON (N = %d) ===========\n', N);
 A_N = 2*eye(N) - diag(ones(N-1,1), 1) - diag(ones(N-1,1), -1);
 b_N = ones(N, 1);
 
